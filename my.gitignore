@@ -1,0 +1,9 @@
+# Dependency Directories
+/backend/node_modules
+/frontend/node_modules
+
+# Environment Variables (CRITICAL: Do not commit secrets)
+/config/.env
+/config/config.env
+.env
+.DS_Store
